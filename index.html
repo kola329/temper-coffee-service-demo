@@ -1,30 +1,177 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101118">
+  <meta name="description" content="ТЕМПЕР — демонстрационный сайт сервиса бытовых и профессиональных кофемашин.">
   <title>ТЕМПЕР — сервис кофемашин</title>
-  <meta name="description" content="Демонстрационный прототип сайта сервиса бытовых и профессиональных кофемашин.">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap');
-    :root{--ink:#10120f;--paper:#f5f4ee;--cream:#e8e4d8;--acid:#d5f83c;--muted:#a5a89f;--line:rgba(16,18,15,.16);--blue:#315aff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 72px));margin:auto}.eyebrow{font:700 10px/1 Unbounded,sans-serif;letter-spacing:.08em;text-transform:uppercase;display:flex;gap:8px;align-items:center}.eyebrow:before{content:'';width:18px;height:4px;background:var(--acid);display:block}.top{height:64px;background:#10120f;color:#fff;position:sticky;top:0;z-index:10}.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font:800 18px/1 Unbounded,sans-serif;letter-spacing:-.08em}.brand i{color:var(--acid);font-style:normal}.nav{display:flex;gap:24px;font-size:12px}.nav a{opacity:.78;transition:.2s}.nav a:hover{opacity:1;color:var(--acid)}.cta{border:1px solid currentColor;font:700 10px/1 Unbounded,sans-serif;padding:13px 16px;text-transform:uppercase;transition:.2s}.cta:hover{background:var(--acid);border-color:var(--acid);color:var(--ink)}
-    .hero{min-height:680px;background:#10120f;color:#fff;position:relative;overflow:hidden}.hero:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 76% 38%,#5a381d 0 3%,transparent 3.5%),radial-gradient(circle at 68% 61%,#e0b67a 0 1%,transparent 1.5%),linear-gradient(125deg,transparent 0 52%,rgba(213,248,60,.22) 52.2%,transparent 52.5%),repeating-linear-gradient(135deg,transparent 0 70px,rgba(255,255,255,.035) 72px 73px);opacity:.9}.hero .wrap{position:relative;padding:42px 0 45px;min-height:616px;display:flex;flex-direction:column}.hero .eyebrow{color:#d9d9d4}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:end;flex:1}.hero h1{font:700 clamp(44px,7.8vw,113px)/.89 Unbounded,sans-serif;letter-spacing:-.09em;max-width:850px;margin:35px 0 0}.hero h1 em{font-style:normal;color:var(--acid)}.hero-copy{align-self:end;max-width:300px;border-top:1px solid rgba(255,255,255,.28);padding-top:14px;font-size:14px;line-height:1.55;color:#d3d4cf}.machine{width:min(390px,100%);height:385px;margin-left:auto;border:1px solid rgba(255,255,255,.25);background:linear-gradient(145deg,#5c544c,#181a18 25% 63%,#767065);box-shadow:18px 20px 0 rgba(213,248,60,.6);position:relative;overflow:hidden}.machine:before{content:'TEMPER';position:absolute;top:27px;left:24px;font:600 13px Unbounded;color:var(--acid);letter-spacing:-.05em}.machine:after{content:'';position:absolute;width:185px;height:185px;border:18px solid #d8d5cc;border-radius:50%;top:88px;left:88px;box-shadow:inset 0 0 0 17px #272925,0 0 0 2px #272925}.machine .spout{position:absolute;background:#252721;width:74px;height:105px;left:144px;bottom:20px;clip-path:polygon(16% 0,84% 0,100% 100%,0 100%)}.machine .cup{position:absolute;width:112px;height:55px;border:4px solid var(--acid);right:22px;bottom:27px;border-radius:0 0 16px 16px}.hero-bottom{display:flex;justify-content:space-between;align-items:end;margin-top:25px;font:700 10px Unbounded;text-transform:uppercase}.scroll{display:flex;gap:10px;align-items:center}.scroll b{border:1px solid rgba(255,255,255,.6);border-radius:50%;width:27px;height:27px;display:grid;place-items:center;font-size:17px}
-    section{padding:118px 0}.lead{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end;margin-bottom:45px}.lead h2{font:700 clamp(36px,5vw,70px)/.94 Unbounded;margin:17px 0 0;letter-spacing:-.085em}.lead h2 span{color:var(--blue)}.lead p{max-width:330px;color:#555a51;font-size:14px;line-height:1.55;margin:0 0 9px}.services{border-top:1px solid var(--line)}.tabs{display:flex;gap:0;overflow:auto;border-bottom:1px solid var(--line)}.tab{border:0;border-right:1px solid var(--line);background:transparent;padding:16px 21px;font:700 10px Unbounded;white-space:nowrap;cursor:pointer;transition:.25s}.tab:first-child{border-left:1px solid var(--line)}.tab.active,.tab:hover{background:var(--ink);color:#fff}.tab.active{box-shadow:inset 0 -4px var(--acid)}.service-content{display:grid;grid-template-columns:1fr 1fr;min-height:370px;border-bottom:1px solid var(--line)}.service-list{padding:55px 7%;border-right:1px solid var(--line);background:repeating-radial-gradient(circle at 0 50%,transparent 0 8px,rgba(49,90,255,.13) 9px 10px,transparent 11px 20px)}.service-list li{list-style:none;padding:13px 0;font-size:18px;border-bottom:1px solid var(--line);opacity:.56;transition:.3s}.service-list li:first-child{border-top:1px solid var(--line)}.service-list li.selected{opacity:1;font-weight:800;color:var(--blue)}.offer{padding:43px 7%;display:flex;flex-direction:column;justify-content:space-between}.offer .tag{font:700 10px Unbounded;text-transform:uppercase;color:var(--blue)}.offer h3{font:700 clamp(25px,3vw,41px)/1 Unbounded;letter-spacing:-.075em;margin:13px 0}.offer p{font-size:14px;line-height:1.55;max-width:440px;color:#50554e}.price{display:flex;justify-content:space-between;gap:18px;align-items:center;border-top:1px solid var(--line);padding-top:20px}.price strong{font:700 19px Unbounded;letter-spacing:-.07em}.button-dark{background:var(--ink);color:#fff;padding:14px 17px;font:700 10px Unbounded;text-transform:uppercase;border:0;cursor:pointer}.button-dark:hover{background:var(--blue)}
-    .dark{background:#10120f;color:#fff}.dark .lead p{color:#c3c6bc}.dark .eyebrow{color:#fff}.process{display:grid;grid-template-columns:.9fr 1.1fr;gap:13%;align-items:start}.process h2{font:700 clamp(39px,5.5vw,76px)/.9 Unbounded;letter-spacing:-.09em;margin:20px 0}.process h2 span{color:#b4c7ff}.steps{border-top:1px solid rgba(255,255,255,.25)}.step{display:grid;grid-template-columns:55px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.25)}.step b{font:600 13px Unbounded;color:var(--acid)}.step h3{font-size:18px;margin:0 0 7px}.step p{font-size:13px;line-height:1.5;color:#bdc1b8;margin:0}
-    .proof{background:#e2e7eb}.papers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.paper{background:#f9faf9;min-height:310px;padding:23px;border:1px solid rgba(16,18,15,.14);display:flex;flex-direction:column;justify-content:space-between;position:relative;transition:transform .25s}.paper:hover{transform:translateY(-8px)}.paper:before{content:'';position:absolute;right:0;top:0;border-style:solid;border-width:0 38px 38px 0;border-color:transparent var(--cream) transparent transparent}.paper .doc{font:600 11px Unbounded;color:var(--blue);border:1px solid var(--blue);width:34px;height:42px;display:grid;place-items:center}.paper h3{font:700 20px/1.08 Unbounded;letter-spacing:-.07em;margin:0}.paper p{font-size:12px;line-height:1.5;color:#60665e;margin:9px 0 0}
-    .coverage{display:grid;grid-template-columns:.85fr 1.15fr;gap:12%;align-items:center}.coverage h2{font:700 clamp(43px,5.5vw,76px)/.9 Unbounded;letter-spacing:-.09em;margin:18px 0}.coverage h2 span{color:var(--blue)}.coverage p{font-size:14px;line-height:1.6;max-width:340px}.map{height:330px;background:linear-gradient(30deg,#cbd4dd 0 14%,#eef0ee 14% 27%,#becbd6 27% 39%,#eef0ee 39% 56%,#c5d1dd 56% 67%,#eef0ee 67%);border:1px solid var(--line);position:relative;overflow:hidden}.map:before,.map:after{content:'';position:absolute;background:rgba(49,90,255,.38);height:3px;width:120%;left:-15%;top:47%;transform:rotate(-26deg);box-shadow:0 66px 0 rgba(49,90,255,.22)}.pin{width:18px;height:18px;background:var(--blue);border:3px solid #fff;border-radius:50%;position:absolute;top:44%;left:54%;box-shadow:0 0 0 5px rgba(49,90,255,.2)}.map label{position:absolute;top:53%;left:58%;background:#fff;padding:7px 10px;font:700 10px Unbounded}.form-section{border-top:1px solid var(--line);padding:92px 0}.form-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:12%;align-items:start}.form-grid h2{font:700 clamp(40px,5vw,70px)/.91 Unbounded;letter-spacing:-.09em;margin:18px 0}.form-grid h2 span{color:var(--blue)}.form-grid p{font-size:13px;line-height:1.55;max-width:300px}.form{background:#dce5ff;padding:28px}.form h3{font:700 25px/1 Unbounded;letter-spacing:-.07em;margin:0 0 23px}.form h3:after{content:'';display:block;width:27px;height:3px;background:var(--blue);margin-top:12px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:7px;font-size:11px;font-weight:800}.field.full{grid-column:1/-1}input,textarea,select{border:1px solid #aab8d4;background:#f8fafc;padding:13px;font:12px Manrope;color:var(--ink);width:100%;border-radius:0}textarea{height:80px;resize:vertical}.form small{font-size:10px;color:#555e70;display:block;margin-top:12px}.faq{background:#f0efe8;border-top:1px solid var(--line);padding:95px 0}.faqgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:12%}.faq h2{font:700 clamp(39px,5vw,68px)/.91 Unbounded;letter-spacing:-.09em;margin:17px 0}.faq h2 span{color:var(--blue)}details{border-top:1px solid var(--line);padding:18px 0}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;list-style:none;font-weight:800;font-size:14px;display:flex;justify-content:space-between;gap:20px}summary:after{content:'+';color:var(--blue);font-size:18px}details p{color:#5f625c;line-height:1.55;font-size:13px;max-width:620px}footer{background:#10120f;color:#fff;padding:30px 0}.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.foot p{font-size:11px;color:#c9cbc5;margin:0}.demo-note{color:var(--acid);font:600 9px Unbounded;text-transform:uppercase}
-    @media(max-width:720px){.wrap{width:min(100% - 36px,560px)}.top{height:59px}.nav{display:none}.cta{padding:11px 10px;font-size:8px}.hero{min-height:640px}.hero .wrap{padding-top:29px;min-height:581px}.hero-grid{display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;gap:20px}.hero h1{font-size:clamp(34px,9.7vw,39px);margin-top:28px;word-break:normal}.hero-copy{font-size:13px;max-width:280px;align-self:start}.machine{height:205px;width:242px;margin:0 0 0 auto;box-shadow:9px 10px 0 rgba(213,248,60,.6)}.machine:before{top:16px;left:13px;font-size:8px}.machine:after{width:100px;height:100px;border-width:10px;box-shadow:inset 0 0 0 9px #272925;top:51px;left:61px}.machine .spout{width:42px;height:52px;left:91px;bottom:12px}.machine .cup{width:65px;height:36px;border-width:3px;right:14px;bottom:13px}.hero-bottom{font-size:8px}.lead,.process,.coverage,.form-grid,.faqgrid{grid-template-columns:1fr;gap:27px}.lead{margin-bottom:33px}.lead h2{font-size:42px}.lead p{font-size:13px}.services section{padding-top:75px}section{padding:77px 0}.service-content{grid-template-columns:1fr;min-height:auto}.service-list{border-right:0;padding:34px 9%;min-height:245px}.service-list li{font-size:15px}.offer{padding:31px 9%;min-height:320px}.offer h3{font-size:27px}.process h2,.coverage h2,.form-grid h2,.faq h2{font-size:43px}.papers{grid-template-columns:1fr;gap:12px}.paper{min-height:210px}.coverage{gap:35px}.map{height:245px}.form-section{padding:72px 0}.form{padding:21px 17px}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.button-dark{width:100%}.faq{padding:72px 0}.foot{align-items:flex-start;flex-direction:column}.foot p{line-height:1.5}.eyebrow{font-size:8px}.eyebrow:before{width:12px;height:3px}}
-  </style>
+  <link rel="preload" href="assets/golos-text.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="#top"><i>//</i> ТЕМПЕР</a><nav class="nav"><a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="#business">Для бизнеса</a><a href="#contacts">Контакты</a></nav><a class="cta" href="#contacts">Вызвать мастера</a></div></header>
-<main id="top"><section class="hero"><div class="wrap"><div class="eyebrow">Ремонт и обслуживание кофемашин</div><div class="hero-grid"><div><h1>Кофемашина не должна <em>останавливать</em> смену.</h1></div><div class="machine" aria-label="Стилизованная профессиональная кофемашина"><i class="spout"></i><i class="cup"></i></div><p class="hero-copy">Для кофеен, ресторанов, отелей и дома. Диагностика, ремонт и регулярное обслуживание — без догадок.</p></div><div class="hero-bottom"><span class="scroll"><b>↓</b> услуги и сроки</span><span>Эспрессо · пар · помол</span></div></div></section>
-<section class="services" id="services"><div class="wrap"><div class="lead"><div><div class="eyebrow">Услуги и цены</div><h2>Что нужно<br><span>вашей машине?</span></h2></div><p>Выберите тип задачи: покажем, с чего начинается работа и что обычно проверяет мастер.</p></div><div class="tabs" role="tablist"><button class="tab active" data-key="cafe">Кофейня</button><button class="tab" data-key="restaurant">Ресторан</button><button class="tab" data-key="hotel">Отель</button><button class="tab" data-key="office">Офис</button><button class="tab" data-key="home">Дом</button></div><div class="service-content"><ul class="service-list" id="serviceList"></ul><article class="offer"><div><span class="tag" id="offerTag"></span><h3 id="offerTitle"></h3><p id="offerText"></p></div><div class="price"><strong id="offerPrice"></strong><a class="button-dark" href="#contacts">Оставить заявку</a></div></article></div></div></section>
-<section class="dark" id="process"><div class="wrap process"><div><div class="eyebrow">Как работаем</div><h2>Сначала найдём<br><span>причину.</span></h2><a class="cta" href="#contacts">Обсудить задачу</a></div><div class="steps"><article class="step"><b>01</b><div><h3>Слушаем бариста или владельца</h3><p>Фиксируем симптомы, модель, нагрузку и время, когда оборудование можно остановить.</p></div></article><article class="step"><b>02</b><div><h3>Проверяем узлы, а не угадываем</h3><p>Диагностика воды, давления, нагрева, помола и электроники — в зависимости от задачи.</p></div></article><article class="step"><b>03</b><div><h3>Согласовываем план работ</h3><p>До ремонта понятно, что делаем и почему. Формат, стоимость и сроки подтверждаются отдельно.</p></div></article><article class="step"><b>04</b><div><h3>Проверяем результат на месте</h3><p>Тестируем пролив и рабочие режимы, передаём рекомендации по ежедневному уходу.</p></div></article></div></div></section>
-<section class="proof" id="business"><div class="wrap"><div class="lead"><div><div class="eyebrow">Для бизнеса</div><h2>Порядок<br><span>в каждой детали.</span></h2></div><p>Блок для документов, регламентов и подтверждений квалификации мастеров. В демо нет вымышленных сертификатов.</p></div><div class="papers"><article class="paper"><span class="doc">01</span><div><h3>Регламент ТО</h3><p>Место для периодичности обслуживания и чек-листа для вашей точки.</p></div></article><article class="paper"><span class="doc">02</span><div><h3>Карточка работ</h3><p>Место для перечня выполненных операций и использованных запчастей.</p></div></article><article class="paper"><span class="doc">03</span><div><h3>Сертификаты</h3><p>Место для реальных свидетельств и допусков мастерской.</p></div></article></div></div></section>
-<section><div class="wrap coverage"><div><div class="eyebrow">Выезд и мастерская</div><h2>Сервис там,<br>где <span>нужен кофе.</span></h2><p>Этот блок универсален: сюда мастерская добавит реальные районы выезда, адрес приёма техники и график работы.</p></div><div class="map" aria-label="Схема зоны обслуживания"><i class="pin"></i><label>Ваша мастерская</label></div></div></section>
-<section class="form-section" id="contacts"><div class="wrap form-grid"><div><div class="eyebrow">Заявка в сервис</div><h2>Вернём<br><span>в рабочий ритм.</span></h2><p>Демонстрационная форма. В опубликованной версии она не отправляет личные данные и нужна для показа структуры заявки.</p></div><form class="form" id="demoForm"><h3>Оставить заявку</h3><div class="fields"><label class="field">Ваше имя<input required placeholder="Как к вам обращаться?"></label><label class="field">Телефон<input required type="tel" placeholder="+7 900 000-00-00"></label><label class="field">Формат<select><option>Кофейня / ресторан / отель</option><option>Офис</option><option>Домашняя кофемашина</option></select></label><label class="field">Удобное время<input placeholder="Например, сегодня после 16:00"></label><label class="field full">Модель и задача<textarea placeholder="Например: La Marzocco — упало давление на второй группе"></textarea></label></div><button class="button-dark" type="submit" style="margin-top:15px">Показать сообщение</button><small id="formHint">Демо: данные не сохраняются и не отправляются.</small></form></div></section>
-<section class="faq"><div class="wrap faqgrid"><div><div class="eyebrow">Частые вопросы</div><h2>До первого<br><span>визита.</span></h2></div><div><details><summary>Можно обслуживать технику до поломки?</summary><p>Да. На живом сайте здесь стоит указать реальные форматы планового ТО и условия конкретной мастерской.</p></details><details><summary>Вы работаете с профессиональными машинами?</summary><p>Эта версия сайта рассчитана и на B2B-направление. Фактические марки и условия указывает сама мастерская.</p></details><details><summary>Сколько занимает диагностика?</summary><p>Срок зависит от модели, нагрузки и нужных деталей. В демонстрации не указаны неподтверждённые сроки.</p></details><details><summary>Можно ли привезти кофемашину самостоятельно?</summary><p>В готовом сайте в этом пункте добавляется настоящий адрес и правила приёма техники.</p></details></div></div></section></main>
-<footer><div class="wrap foot"><a class="brand" href="#top"><i>//</i> ТЕМПЕР</a><p>Демонстрационный прототип сайта для сервиса кофемашин. Данные, цены и документы — заглушки для презентации.</p><span class="demo-note">DEMO / 2026</span></div></footer>
-<script>const data={cafe:{tag:'Кофейня',list:['Падение давления','Не идёт пар','Плановое ТО'],title:'Техника держит темп смены.',text:'Диагностика рабочих узлов, чистка и профилактика. Состав работ зависит от модели и реальной причины неисправности.',price:'Стоимость после диагностики'},restaurant:{tag:'Ресторан',list:['Сбой на нескольких группах','Настройка помола','Вода и фильтрация'],title:'Эспрессо — часть вашего сервиса.',text:'Формат для машин с высокой нагрузкой: проверка рабочих параметров и понятный план восстановления.',price:'Расчёт до начала работ'},hotel:{tag:'Отель',list:['Нестабильная выдача','Обслуживание завтраков','Запасная техника'],title:'Кофе для гостей без пауз.',text:'В разделе можно описать реальный регламент обслуживания кофемашин в номерах, лобби и ресторане отеля.',price:'По договору обслуживания'},office:{tag:'Офис',list:['Машина не запускается','Горький вкус','Чистка от накипи'],title:'Пусть перерыв остаётся перерывом.',text:'Для офисных машин: диагностика, уход и ремонт с учётом удобного времени для команды.',price:'Индивидуальный расчёт'},home:{tag:'Дом',list:['Течёт вода','Не мелет зерно','Ошибка на дисплее'],title:'Вернём привычный ритуал.',text:'Проверка бытовой кофемашины и объяснение результата без сложных слов и неподтверждённых обещаний.',price:'После осмотра'}};const list=document.querySelector('#serviceList'),tag=document.querySelector('#offerTag'),title=document.querySelector('#offerTitle'),text=document.querySelector('#offerText'),price=document.querySelector('#offerPrice');function set(k){const x=data[k];list.innerHTML=x.list.map((v,i)=>`<li class="${i===1?'selected':''}">○&nbsp; ${v}</li>`).join('');tag.textContent=x.tag;title.textContent=x.title;text.textContent=x.text;price.textContent=x.price;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.key===k))}document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>set(b.dataset.key)));set('cafe');document.querySelector('#demoForm').addEventListener('submit',e=>{e.preventDefault();document.querySelector('#formHint').textContent='Готово: это демонстрация — заявка не была отправлена.'});</script>
-</body></html>
+  <a class="skip" href="#services">К услугам</a>
+  <header class="top" id="top">
+    <a class="brand" href="#top" aria-label="Темпер, главная"><i></i>ТЕМПЕР<span>СЕРВИС КОФЕМАШИН</span></a>
+    <nav aria-label="Навигация">
+      <a href="#services">Услуги</a><a href="#about">О сервисе</a><a href="#team">Мастера</a><a href="#location">Контакты</a>
+    </nav>
+    <a class="button top-cta" href="#booking">Оставить заявку</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Сервис кофемашин ТЕМПЕР">
+      <div class="hero-sticky">
+        <div class="hero-scene">
+          <div class="hero-topline"><span>Ремонт и обслуживание кофемашин</span><span>Демоверсия</span></div>
+          <div class="hero-name" aria-hidden="true">ТЕМПЕР</div>
+          <span class="part part-mirror dental-object" aria-hidden="true"></span>
+          <span class="part part-aligner dental-object" aria-hidden="true"></span>
+          <span class="part part-handpiece dental-object" aria-hidden="true"></span>
+          <span class="part part-crown dental-object" aria-hidden="true"></span>
+          <div class="hero-message">
+            <h1>Кофемашина<br>всегда в темпе.</h1>
+            <a class="button light" href="#services">Смотреть услуги</a>
+          </div>
+          <div class="hero-bottomline"><a href="#services"><b>↓</b> Услуги и цены</a><span>Диагностика · ТО · Ремонт</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalog" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Услуги и цены</p><h2>Что нужно<br><em>вашей машине?</em></h2></div>
+          <p>Выберите направление, чтобы посмотреть работы и понять, с чего начинается ремонт.</p>
+        </div>
+        <div class="catalog-tabs" id="categories" role="group" aria-label="Направления сервиса"></div>
+        <div class="catalog-layout">
+          <div class="dial">
+            <div class="dial-ring" aria-hidden="true"></div>
+            <div class="dial-list" id="service-list" role="group" aria-label="Услуги"></div>
+            <div class="dial-controls">
+              <button class="round" id="prev-service" type="button" aria-label="Предыдущая услуга">↑</button>
+              <span id="dial-counter"></span>
+              <button class="round" id="next-service" type="button" aria-label="Следующая услуга">↓</button>
+            </div>
+          </div>
+          <article class="service-detail" id="service-detail" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="wrap split">
+          <div><p class="eyebrow">О сервисе</p><h2>Сначала найдём<br><em>причину.</em></h2><a class="text-link" href="#team">Познакомиться с мастерами</a></div>
+        <div>
+          <p class="about-intro">Один звук не всегда объясняет поломку. Сначала проверяем машину, затем объясняем причину и план работ.</p>
+          <div class="principle"><strong>Показываем, что нашли</strong><p>Объясняем, откуда взялась проблема и в каком состоянии узлы.</p></div>
+          <div class="principle"><strong>Согласовываем смету</strong><p>Обсуждаем объём работ, запчасти и сроки до начала ремонта.</p></div>
+          <div class="principle"><strong>Рассказываем, что дальше</strong><p>После работ отмечаем, что контролировать и когда вернуться на ТО.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section documents" id="documents" aria-labelledby="certificates-title">
+      <div class="wrap">
+        <div class="section-head"><div><h2 id="certificates-title">Наши <em>сертификаты.</em></h2></div><p>Здесь размещаются документы о квалификации и обучении мастеров. В демоверсии показаны места для реальных сканов.</p></div>
+        <div class="doc-grid">
+          <figure class="doc-card"><div class="doc-paper" aria-hidden="true"></div><figcaption>Сертификат сервисного специалиста</figcaption></figure>
+          <figure class="doc-card"><div class="doc-paper" aria-hidden="true"></div><figcaption>Свидетельство об обучении</figcaption></figure>
+          <figure class="doc-card"><div class="doc-paper" aria-hidden="true"></div><figcaption>Допуски и квалификация</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section team" id="team">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">Команда</p><h2>Кому доверить<br><em>оборудование?</em></h2></div><p>Выберите мастера по специализации. Его имя появится в заявке.</p></div>
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+
+    <section class="section location" id="location">
+      <div class="wrap split location-layout">
+        <div><p class="eyebrow">Как добраться</p><h2>Привозите<br><em>в сервис.</em></h2>
+          <address>Москва<br>Сервисный проезд, 12</address>
+          <p>Пн–сб, 09:00–20:00<br>Вс, 10:00–18:00</p>
+          <button class="text-link" id="route" type="button" aria-expanded="false" aria-controls="route-info">Показать схему заезда</button>
+          <p id="route-info" hidden>На схеме отмечен заезд в сервис с Сервисного проезда.</p>
+          <p class="muted">Вымышленный адрес для демонстрации.</p>
+        </div>
+        <div class="map" role="img" aria-label="Демонстрационная схема заезда в сервис">
+          <div class="map-block b1"></div><div class="map-block b2"></div><div class="map-block b3"></div><div class="map-block b4"></div>
+          <div class="map-street s1"></div><div class="map-street s2"></div><div class="map-street s3"></div>
+          <div class="map-path"></div><span class="map-label">Сервисный проезд</span><div class="map-pin"><i></i><span>Бокс · ТЕМПЕР</span></div>
+          <span class="map-caption">Схема заезда</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking">
+      <div class="wrap split">
+        <div><p class="eyebrow">Заявка в сервис</p><h2>Начнём<br><em>с диагностики.</em></h2><p>Оставьте контакты, выберите задачу или коротко опишите, что случилось с машиной.</p><p class="muted">Вводите вымышленные данные. Это демонстрационная форма.</p></div>
+        <form id="booking-form">
+          <h3>Оставить заявку</h3>
+          <div class="selected-specialist" id="chosen-master" hidden><span></span><button type="button" class="text-link" id="remove-master">Убрать</button></div>
+          <div class="form-grid">
+            <label><span>Ваше имя</span><input name="name" required maxlength="80" placeholder="Как к вам обращаться?" autocomplete="off"></label>
+            <label><span>Телефон</span><input name="phone" type="tel" required maxlength="24" placeholder="+7 900 000-00-00" autocomplete="off" inputmode="tel"></label>
+            <label><span>Услуга</span><select name="service" id="booking-service"></select></label>
+            <label><span>Удобная дата <small>по желанию</small></span><input type="date" name="date" id="booking-date"></label>
+            <label class="full"><span>Пожелания по времени <small>по желанию</small></span><textarea name="note" rows="2" maxlength="300" placeholder="Например, удобнее после 17:00"></textarea></label>
+          </div>
+          <label class="check"><input type="checkbox" required><span>Согласен на сохранение тестовой заявки в этом браузере.</span></label>
+          <button class="button dark" type="submit">Оставить заявку</button>
+          <p class="form-help">Выбранная дата служит пожеланием. Заявка появляется в демо-админке.</p>
+          <div id="booking-status" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="wrap split">
+        <div><p class="eyebrow">Частые вопросы</p><h2>До первого<br><em>визита.</em></h2><a class="text-link" href="#booking">Перейти к записи</a></div>
+        <div class="faq-list">
+          <details><summary>Что сообщить перед диагностикой?</summary><p>Марку, модель и симптомы. Для кофейни также пригодятся данные о нагрузке и времени, когда машину можно остановить.</p></details>
+          <details><summary>Что выбрать, если не знаю причину поломки?</summary><p>Выберите «Нужна консультация». Мастер уточнит симптомы и подскажет подходящий формат диагностики.</p></details>
+          <details><summary>Почему цены указаны «от»?</summary><p>Итог зависит от состояния узлов и нужных деталей. Цены в демоверсии показаны для структуры каталога.</p></details>
+          <details><summary>Можно привезти кофемашину самостоятельно?</summary><p>Да, если мастерская принимает технику. В реальном сайте здесь добавляют настоящий адрес и правила приёма.</p></details>
+          <details><summary>Можно выбрать конкретного мастера?</summary><p>Да. Нажмите «Записаться» в карточке мастера — его имя появится в форме.</p></details>
+          <details><summary>Форма сразу подтверждает визит?</summary><p>Нет. В демоверсии заявка сохраняется только в браузере. Реальное время подтверждает мастерская.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><i></i>ТЕМПЕР<span>СЕРВИС КОФЕМАШИН</span></a>
+      <p>Демоверсия. Сервис, адрес, мастера и цены вымышлены.</p>
+      <button class="button footer-button" id="open-admin" type="button">Демо-админка</button>
+    </div>
+  </footer>
+
+  <dialog class="admin-dialog" id="admin" aria-labelledby="admin-title">
+    <div class="admin-shell">
+      <aside>
+        <p class="brand"><i></i>ТЕМПЕР</p>
+        <p class="muted">Демо-админка</p>
+        <div class="admin-tabs" id="admin-tabs" role="group" aria-label="Разделы админки">
+          <button type="button" data-tab="requests">Заявки</button>
+          <button type="button" data-tab="prices">Цены</button>
+          <button type="button" data-tab="masters">Мастера</button>
+        </div>
+        <form method="dialog"><button class="text-link" type="submit">Вернуться на сайт</button></form>
+      </aside>
+      <div class="admin-main">
+        <div class="admin-head"><h2 id="admin-title"></h2><form method="dialog"><button class="round" aria-label="Закрыть админку">×</button></form></div>
+        <p class="muted">Данные сохраняются в этом браузере.</p>
+        <div id="admin-content"></div><p id="admin-status" role="status"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
 
