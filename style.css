@@ -291,7 +291,7 @@ th{color:#414b66}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.hero{height:auto;min-height:0}.hero-sticky{position:relative}.hero-name{transform:translate(-52%,-85%) scale(.9)}.part{opacity:.5;transform:none}.hero-message{opacity:1;transform:none;top:57%}}
 
-.dental-object{display:block;aspect-ratio:1;background:url(coffee-objects-v2.png) no-repeat;background-size:200% 200%;border-radius:0;box-shadow:none}
+.dental-object{display:block;height:clamp(125px,27vw,430px);aspect-ratio:1;background:url(coffee-objects-v2.png) no-repeat;background-size:200% 200%;border-radius:0;box-shadow:none}
 .part-mirror,.object-mirror{background-position:0 0}
 .part-crown,.object-crown{background-position:100% 0}
 .part-handpiece,.object-handpiece{background-position:0 100%}
